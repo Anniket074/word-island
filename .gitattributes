@@ -1,0 +1,36 @@
+* text=auto
+
+# Unity YAML and code are text
+*.cs text diff=csharp
+*.unity text
+*.prefab text
+*.asset text
+*.mat text
+*.meta text
+*.txt text
+*.md text
+*.json text
+*.jslib text
+*.uxml text
+*.uss text
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.exr binary
+*.hdr binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
+*.pdf binary
+*.zip binary
+*.dll binary
+*.so binary
+*.a binary
+*.bundle binary
