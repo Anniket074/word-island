@@ -123,8 +123,8 @@ content are code:
 **Procedural art.** Every model in the game &mdash; islands, cottages, trees,
 boats, the postcard dioramas, the UI icons &mdash; is assembled at runtime from
 generated meshes (`Scripts/Art/MeshBuilder.cs`, `Pieces.cs`, `Island/`). There
-are no imported models or textures; the only art files in the project are two
-fonts.
+are no imported models or textures; the game's own art assets are two fonts and
+two shaders.
 
 **Synthesised audio.** All music and sound effects are generated as PCM at
 startup and wrapped in clips with `AudioClip.Create`
