@@ -18,6 +18,11 @@
   <img src="StoreAssets/cover_landscape_1920x1080.png" alt="Word Island key art" width="100%">
 </p>
 
+<p align="center">
+  ▶ <a href="StoreAssets/preview_landscape_1920x1080.mp4">Landscape preview</a> ·
+  <a href="StoreAssets/preview_portrait_1080x1620.mp4">Portrait preview</a>
+</p>
+
 ---
 
 ## About the game
